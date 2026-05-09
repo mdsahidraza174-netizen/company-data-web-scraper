@@ -219,7 +219,7 @@ This project is developed strictly for educational purposes. The scraping target
 Data Analyst | Python Developer
 
 - GitHub: [Sahid Raza](https://github.com/your-mdsahidraza174-neitzen)
-- LinkedIn: [linkedin.com/in/your-profile](https://www.linkedin.com/in/sahid-raza-255352320/)
+- LinkedIn: [linkedin.com/in/mdsahidraza](https://www.linkedin.com/in/sahid-raza-255352320/)
 - Email: your.mdsahidraza174@example.com
 
 ---
