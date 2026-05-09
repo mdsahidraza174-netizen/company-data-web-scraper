@@ -218,9 +218,9 @@ This project is developed strictly for educational purposes. The scraping target
 **Your Name**
 Data Analyst | Python Developer
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- Email: your.email@example.com
+- GitHub: [Sahid Raza](https://github.com/your-mdsahidraza174-neitzen)
+- LinkedIn: [linkedin.com/in/your-profile](https://www.linkedin.com/in/sahid-raza-255352320/)
+- Email: your.mdsahidraza174@example.com
 
 ---
 
